@@ -1,5 +1,19 @@
 # Changelog
 
+## [2026-12-09]
+- **Files Created/Updated**: `index.html`, `tailwind.config.js`, `vite.config.js`, `src/index.css`, `src/App.jsx`, `src/data/portfolioData.js`, `src/components/MotionPrimitives.jsx`, `src/components/BackgroundEffects.jsx`, `src/components/Navbar.jsx`, `src/components/Hero.jsx`, `src/components/About.jsx`, `src/components/Skills.jsx`, `src/components/Experience.jsx`, `src/components/ProjectPreview.jsx`, `src/components/Projects.jsx`, `src/components/Education.jsx`, `src/components/Certifications.jsx`, `src/components/Contact.jsx`, `src/components/Footer.jsx`
+- **Description**: Redesigned portfolio into modular React components with deep navy/purple/blue theme, Framer Motion animations, interactive previews, and Vercel-ready Vite routing.
+- **Files Changed**: `src/data/portfolioData.js`, `src/components/MotionPrimitives.jsx`, `src/components/BackgroundEffects.jsx`, `src/components/Navbar.jsx`, `src/components/Hero.jsx`, `src/components/About.jsx`, `src/components/Skills.jsx`, `src/components/Experience.jsx`, `src/components/ProjectPreview.jsx`, `src/components/Projects.jsx`, `src/components/Education.jsx`
+- **Description**: Added MERN Stack Developer to typing titles, replaced Job Portal with Mock Interview Training Platform Using AI Agents, and upgraded scroll, 3D tilt, orbital, and staggered animations.
+- **Files Changed**: `src/data/portfolioData.js`, `src/components/Certifications.jsx`
+- **Description**: Added Show Credential modal viewer supporting certificate PDF/image files (`certificateFile`) and external verification links (`certificateUrl`).
+- **Files Created/Updated**: `public/certificates/*`, `src/data/portfolioData.js`, `src/components/Certifications.jsx`, `src/components/Experience.jsx`, `src/components/Hero.jsx`, `src/components/BackgroundEffects.jsx`, `src/components/Footer.jsx`
+- **Description**: Linked all 4 uploaded certificate images to the Show Credentials modal, restored Teklearn and NEST Cyber Campus internships, and added hero metrics strip, trailing cursor ring, and floating scroll-to-top animations.
+- **Files Changed**: `src/components/Certifications.jsx`
+- **Description**: Removed inline certificate thumbnails from certification cards so certificates are only shown inside the modal when clicking Show Credential.
+- **Files Created/Updated**: `public/Nanditha_M_Resume.pdf`, `src/data/portfolioData.js`, `src/components/Resume.jsx`, `src/App.jsx`
+- **Description**: Added Resume section with embedded PDF viewer, fullscreen preview modal, and direct download linked to the uploaded resume PDF.
+
 ## [2026-11-23]
 - **Files Created/Updated**: `package.json`, `vite.config.js`, `tailwind.config.js`, `postcss.config.js`, `index.html`, `src/main.jsx`, `src/App.jsx`, `src/index.css`
 - **Description**: Initialized Vite React application with Tailwind CSS and built complete responsive portfolio homepage with mailto contact.
