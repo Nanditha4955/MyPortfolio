@@ -43,7 +43,13 @@ export default function Education() {
                       </h3>
                       <p className="text-slate-300 text-sm sm:text-base mt-1 font-medium">
                         {edu.institution}
+                        {edu.period ? ` • ${edu.period}` : ''}
                       </p>
+                      {edu.cgpa && (
+                        <p className="text-xs font-mono text-slate-400 mt-1.5">
+                          {edu.cgpa}
+                        </p>
+                      )}
                     </div>
                   </div>
 

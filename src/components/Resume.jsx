@@ -59,9 +59,8 @@ export default function Resume() {
               </h3>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Includes hands-on experience in React, Node.js, Python, PHP, and MySQL,
-                along with enterprise CRM internship contributions and AWS/NPTEL/Infosys
-                credentials.
+                Includes hands-on experience in React, Node.js, Express.js, Java, Python, and
+                MySQL, along with CRM internship contributions and AWS/NPTEL/Infosys credentials.
               </p>
 
               <div className="flex flex-wrap gap-3 pt-1">

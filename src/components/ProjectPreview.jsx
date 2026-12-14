@@ -6,11 +6,11 @@ import {
   ExternalLink,
   Eye,
   Github,
+  MapPin,
   Mic,
   Plus,
   Sparkles,
   Trash2,
-  Users,
   Wallet,
   X,
 } from 'lucide-react';
@@ -181,11 +181,11 @@ export function ProjectVisualPreview({ type, interactive = false }) {
     );
   }
 
-  if (type === 'crm') {
-    const stages = [
-      { label: 'Agent Profile', status: 'Verified', color: 'text-emerald-300 bg-emerald-500/15' },
-      { label: 'KYC & Docs', status: 'Completed', color: 'text-sky-300 bg-sky-500/15' },
-      { label: 'Dashboard Sync', status: 'Active', color: 'text-violet-300 bg-violet-500/15' },
+  if (type === 'bus-tracking') {
+    const stops = [
+      { label: 'Route A • Main Gate', status: 'Departed', color: 'text-emerald-300 bg-emerald-500/15' },
+      { label: 'Junction Stop #2', status: 'On Time', color: 'text-sky-300 bg-sky-500/15' },
+      { label: 'Campus Arrival', status: 'Live GPS', color: 'text-violet-300 bg-violet-500/15' },
     ];
 
     return (
@@ -193,38 +193,38 @@ export function ProjectVisualPreview({ type, interactive = false }) {
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-2">
             <div className="p-1.5 rounded-lg bg-sky-500/20 text-sky-300">
-              <Users className="w-4 h-4" />
+              <MapPin className="w-4 h-4" />
             </div>
-            <span className="text-xs font-semibold text-white">INDBIN CRM</span>
+            <span className="text-xs font-semibold text-white">Bus Tracker</span>
           </div>
           <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-violet-500/15 text-violet-300 border border-violet-500/30">
-            Agent Modules
+            GPS · Live
           </span>
         </div>
 
         <div className="grid grid-cols-2 gap-2 mb-3">
           <div className="p-2.5 rounded-xl bg-[#050816]/90 border border-slate-800">
-            <p className="text-[10px] text-slate-400">Onboarding Flow</p>
-            <p className="text-xs font-semibold text-white mt-0.5">Multi-Step Pipeline</p>
+            <p className="text-[10px] text-slate-400">Telemetry</p>
+            <p className="text-xs font-semibold text-white mt-0.5">Real-Time Updates</p>
           </div>
           <div className="p-2.5 rounded-xl bg-[#050816]/90 border border-slate-800">
             <p className="text-[10px] text-slate-400">Architecture</p>
-            <p className="text-xs font-semibold text-sky-300 mt-0.5">React · PHP · MySQL</p>
+            <p className="text-xs font-semibold text-sky-300 mt-0.5">Java · Firebase</p>
           </div>
         </div>
 
         <div className="space-y-1.5">
-          {stages.map((stage) => (
+          {stops.map((stop) => (
             <div
-              key={stage.label}
+              key={stop.label}
               className="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-[#050816]/85 border border-slate-800/80 text-[11px]"
             >
               <div className="flex items-center gap-2 text-slate-200">
                 <CheckCircle2 className="w-3.5 h-3.5 text-violet-400" />
-                <span>{stage.label}</span>
+                <span>{stop.label}</span>
               </div>
-              <span className={`px-2 py-0.5 rounded-full text-[10px] font-mono ${stage.color}`}>
-                {stage.status}
+              <span className={`px-2 py-0.5 rounded-full text-[10px] font-mono ${stop.color}`}>
+                {stop.status}
               </span>
             </div>
           ))}
@@ -365,7 +365,7 @@ export function ProjectPreviewModal({ project, onClose }) {
                     ? 'Interactive UI demo above — live deployment link placeholder'
                     : project.previewType === 'ai-interview'
                     ? 'Interactive AI agent speech-evaluation simulation'
-                    : 'Enterprise CRM module preview'}
+                    : 'Real-time Java & Firebase GPS tracking preview'}
                 </span>
 
                 <div className="flex items-center gap-2.5">

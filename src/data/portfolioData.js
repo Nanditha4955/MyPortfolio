@@ -30,14 +30,14 @@ export const ABOUT_HIGHLIGHTS = [
     title: 'Frontend & Backend Craft',
     subtitle: 'End-to-End Web Applications',
     description:
-      'Passionate about building responsive React interfaces paired with structured server-side logic in Python, PHP, and SQL.',
+      'Passionate about building responsive React interfaces paired with Node.js, Express.js, Python, and relational or NoSQL databases.',
   },
   {
     phase: '03',
     title: 'Real-World CRM Engineering',
-    subtitle: 'Business Workflows & Dashboards',
+    subtitle: 'Multi-Tiered Systems & RBAC',
     description:
-      'Hands-on experience working on enterprise CRM modules including agent onboarding workflows, dashboards, and database integration.',
+      'Hands-on experience supporting a multi-tiered MySQL CRM platform, implementing role-based access control, and debugging across application and database layers.',
   },
   {
     phase: '04',
@@ -55,47 +55,46 @@ export const SKILL_CATEGORIES = [
     accent: 'from-violet-500/20 to-sky-500/20',
     border: 'hover:border-violet-500/40',
     iconColor: 'text-violet-400',
-    skills: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Tailwind CSS'],
+    skills: ['React JS', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Figma (UI/UX)'],
   },
   {
     id: 'backend',
-    title: 'Backend',
+    title: 'Backend & Languages',
     accent: 'from-blue-500/20 to-indigo-500/20',
     border: 'hover:border-blue-500/40',
     iconColor: 'text-sky-400',
-    skills: ['Python', 'PHP', 'C'],
+    skills: ['Node JS', 'Express JS', 'RESTful APIs', 'Java', 'Python', 'C'],
   },
   {
     id: 'database',
-    title: 'Database',
+    title: 'Database & Cloud',
     accent: 'from-indigo-500/20 to-purple-500/20',
     border: 'hover:border-indigo-500/40',
     iconColor: 'text-indigo-400',
-    skills: ['MySQL', 'SQL'],
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Firebase', 'AWS'],
   },
   {
     id: 'tools',
-    title: 'Tools',
+    title: 'Tools & Practices',
     accent: 'from-purple-500/20 to-blue-500/20',
     border: 'hover:border-purple-500/40',
     iconColor: 'text-purple-400',
-    skills: ['Git', 'GitHub', 'VS Code', 'Figma', 'Vercel'],
+    skills: ['Git', 'GitHub', 'VS Code', 'XAMPP', 'MySQL Workbench', 'Agile/SDLC'],
   },
 ];
 
 export const EXPERIENCES = [
   {
     role: 'Software Developer Intern',
-    company: 'INDBIN Fintech Services LLP',
+    company: 'INDBIN CRM Fintech Services LLP',
     period: 'Aug 2026 – Present',
     type: 'Internship',
-    stack: ['React', 'Tailwind CSS', 'Python', 'PHP', 'MySQL'],
+    stack: ['React JS', 'MySQL', 'MySQL Workbench', 'XAMPP', 'Git'],
     points: [
-      'Worked on a CRM application supporting core fintech operations.',
-      'Contributed to agent onboarding and interactive dashboard modules.',
-      'Built and maintained features using React, Tailwind CSS, Python, PHP, and MySQL.',
-      'Gained hands-on experience understanding application architecture and real-world business workflows.',
-      'Collaborated closely with cross-functional team members throughout development.',
+      'Build and support a multi-tiered MySQL CRM platform spanning front-end, application and relational database layers in an agile, cross-functional team.',
+      'Debug and resolve software and database issues using root-cause analysis in MySQL Workbench, restoring functionality quickly and improving reliability.',
+      'Implement role-based access control and configure CRM modules (users, roles, notifications, integrations, documents, events, reports, communication).',
+      'Own the local development environment (XAMPP, MySQL Workbench, Git) and collaborate with the team to deliver fixes.',
     ],
   },
   {
@@ -103,10 +102,9 @@ export const EXPERIENCES = [
     company: 'Teklearn',
     period: 'Dec 2024',
     type: 'Internship',
-    stack: ['Figma', 'AI-Assisted Design Tools', 'Prototyping'],
+    stack: ['Figma', 'AI-Assisted Design Tools'],
     points: [
-      'Crafted modern user-centric interfaces and responsive design systems for enterprise software in Figma.',
-      'Leveraged AI-assisted design tooling to accelerate wireframing, color harmony testing, and rapid prototyping.',
+      'Designed customer-focused interfaces for enterprise applications in Figma using AI-assisted design tools.',
     ],
   },
   {
@@ -114,10 +112,9 @@ export const EXPERIENCES = [
     company: 'NEST Cyber Campus',
     period: 'May 2023',
     type: 'Internship',
-    stack: ['Python', 'Scripting', 'Data Parsing'],
+    stack: ['Python', 'Scripting', 'Automation'],
     points: [
-      'Engineered Python automation scripts for data cleansing, file parsing, and recurring data workflows.',
-      'Strengthened foundational algorithmic problem-solving and structured program modularity.',
+      'Applied Python to scripting, automation and data manipulation tasks, strengthening problem solving and algorithmic thinking.',
     ],
   },
 ];
@@ -129,33 +126,16 @@ export const PROJECTS = [
     category: 'React Web App',
     badge: 'Featured Build',
     description:
-      'A clean, responsive personal finance application built with React.js to add and delete transactions while tracking income, expenses, and live balance.',
+      'Built a React expense tracker for monitoring personal spending, using a component-based UI and Vite for fast builds.',
     highlights: [
-      'Add and delete income or expense entries effortlessly',
-      'Real-time calculation of total income, expenses, and net balance',
-      'Clean, responsive interface built for desktop and mobile',
+      'Component-based React UI for tracking income, expenses, and personal spending',
+      'Built with Vite for fast development and optimized production builds',
+      'Deployed live on Vercel with source code hosted on GitHub',
     ],
-    tech: ['React.js', 'JavaScript', 'CSS3', 'Responsive UI'],
+    tech: ['React', 'Vite', 'JavaScript'],
     githubUrl: 'https://github.com/Nanditha4955/expense-tracker',
-    liveDemoUrl: null, // Placeholder: Live deployment URL pending
-    previewType: 'expense',
-  },
-  {
-    id: 'indbin-crm',
-    title: 'INDBIN CRM',
-    category: 'Enterprise CRM System',
-    badge: 'Internship Project',
-    description:
-      'Full-stack CRM platform featuring streamlined agent management, structured onboarding workflows, and operational dashboard modules.',
-    highlights: [
-      'Agent onboarding pipeline and status verification workflows',
-      'Modular dashboard views for operational tracking and reporting',
-      'Integrated React, Tailwind CSS, Python, PHP, and MySQL layers',
-    ],
-    tech: ['React', 'Tailwind CSS', 'Python', 'PHP', 'MySQL'],
-    githubUrl: null, // Proprietary / placeholder
     liveDemoUrl: null,
-    previewType: 'crm',
+    previewType: 'expense',
   },
   {
     id: 'ai-mock-interview',
@@ -163,16 +143,33 @@ export const PROJECTS = [
     category: 'Academic Project',
     badge: '2025 – 2026',
     description:
-      'An AI-powered training platform that listens to speech and candidate responses in real-time, evaluating articulation, keyword relevance, and answer structure to generate instant, actionable interview feedback.',
+      'Designed and built from scratch an AI-powered Python platform, turning a broadly defined problem into a working product.',
     highlights: [
-      'Real-time speech and candidate response evaluation',
-      'Analyzes articulation, keyword relevance, and answer structure',
-      'Generates instant, actionable interview feedback via AI agents',
+      'Designed and built from scratch as an AI-powered Python platform',
+      'Applied Machine Learning and NLP to analyze speech and candidate answers',
+      'Generates real-time, predictive interview feedback',
     ],
-    tech: ['Python', 'Machine Learning', 'NLP', 'Speech Analysis'],
+    tech: ['Python', 'Machine Learning', 'NLP'],
     githubUrl: null,
     liveDemoUrl: null,
     previewType: 'ai-interview',
+  },
+  {
+    id: 'school-bus-tracking',
+    title: 'School Bus Tracking System',
+    category: 'Academic Project',
+    badge: '2025',
+    description:
+      'Developed an object-oriented Java application with a cloud-based Firebase backend delivering real-time GPS bus tracking and live data updates.',
+    highlights: [
+      'Object-oriented Java application architecture for route and fleet tracking',
+      'Cloud-based Firebase backend for synchronized real-time data updates',
+      'Live GPS bus location tracking for improved transit visibility',
+    ],
+    tech: ['Java', 'Firebase', 'GPS'],
+    githubUrl: null,
+    liveDemoUrl: null,
+    previewType: 'bus-tracking',
   },
 ];
 
@@ -180,6 +177,8 @@ export const EDUCATION = [
   {
     degree: 'B.Tech in Computer Science and Engineering',
     institution: 'Mangalam College of Engineering',
+    period: '2022 – 2026',
+    cgpa: 'CGPA: 7.53 / 10 | Minor Degree in Robotics and Automation',
     focus: [
       'Data Structures & Algorithms',
       'Database Management Systems',

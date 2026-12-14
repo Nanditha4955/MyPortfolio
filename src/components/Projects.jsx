@@ -13,7 +13,7 @@ export default function Projects() {
       <SectionHeader
         eyebrow="Featured Projects"
         title="Selected Works & Engineering Builds"
-        subtitle="A showcase of React web applications, enterprise CRM workflows, and AI-agent interview evaluation."
+        subtitle="A showcase of React web applications, AI-agent interview evaluation, and real-time GPS tracking."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
@@ -115,7 +115,7 @@ export default function Projects() {
                         ) : (
                           <>
                             <Eye className="w-3.5 h-3.5 text-sky-400" />
-                            <span>Module Preview</span>
+                            <span>Tracker Preview</span>
                           </>
                         )}
                       </button>

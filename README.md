@@ -22,12 +22,12 @@ A modern, responsive developer portfolio built with **React**, **Vite**, **Tailw
 - **Deep Navy, Violet & Blue Design:** Glassmorphic cards, ambient cosmic gradients, custom motion primitives, and 3D tilt interactions with `prefers-reduced-motion` support.
 - **Responsive Navigation:** Sticky navbar with mobile drawer and smooth section scrolling.
 - **Portfolio Sections:**
-  - **Hero:** Dynamic typewriter roles (`Full-Stack Developer`, `MERN Stack Developer`, `React Developer`, `Software Developer`), interactive multi-tab code preview (`Developer.jsx`, `CRMWorkflow.php`, `AIAgent.py`), and quick navigation.
-  - **About:** Engineering background covering full-stack development (React, Python, PHP, SQL) and enterprise CRM workflows.
-  - **Skills:** Categorized into **Frontend**, **Backend** (`Python`, `PHP`, `C`), **Database** (`MySQL`, `SQL`), and **Tools** (`Git`, `GitHub`, `VS Code`, `Figma`, `Vercel`).
-  - **Experience:** Internships at **INDBIN Fintech Services LLP**, **Teklearn**, and **NEST Cyber Campus**.
-  - **Projects:** Interactive showcase with live UI mock previews for **Expense Tracker**, **INDBIN CRM**, and **Mock Interview Training Platform Using AI Agents**.
-  - **Education:** B.Tech in Computer Science and Engineering at Mangalam College of Engineering.
+  - **Hero:** Dynamic typewriter roles (`Full-Stack Developer`, `MERN Stack Developer`, `React Developer`, `Software Developer`), interactive multi-tab code preview (`Developer.jsx`, `CRMService.js`, `AIAgent.py`), and quick navigation.
+  - **About:** Engineering background covering full-stack development (React, Node.js, Express.js, Python, SQL/NoSQL) and multi-tiered CRM engineering.
+  - **Skills:** Categorized into **Frontend** (`React JS`, `JavaScript (ES6+)`, `HTML5`, `CSS3`, `Tailwind CSS`, `Figma (UI/UX)`), **Backend & Languages** (`Node JS`, `Express JS`, `RESTful APIs`, `Java`, `Python`, `C`), **Database & Cloud** (`MySQL`, `PostgreSQL`, `MongoDB`, `Firebase`, `AWS`), and **Tools & Practices** (`Git`, `GitHub`, `VS Code`, `XAMPP`, `MySQL Workbench`, `Agile/SDLC`).
+  - **Experience:** Internships at **INDBIN CRM Fintech Services LLP**, **Teklearn**, and **NEST Cyber Campus**.
+  - **Projects:** Interactive showcase with live UI mock previews for **Expense Tracker**, **Mock Interview Training Platform Using AI Agents**, and **School Bus Tracking System**.
+  - **Education:** B.Tech in Computer Science and Engineering (2022–2026, CGPA 7.53/10, Minor Degree in Robotics and Automation) at Mangalam College of Engineering.
   - **Certifications:** Credentials from Infosys Springboard (MERN Stack & FSD), AWS (Cloud Practitioner Essentials & Foundations of Prompt Engineering), and NPTEL • IIT Madras (Python for Data Science), with a **Show Credential** modal viewer.
   - **Resume:** Direct PDF download (`Nanditha_M_Resume.pdf`), fullscreen preview modal, and open-in-new-tab option.
   - **Contact:** Direct contact links and client-side `mailto:` inquiry form.

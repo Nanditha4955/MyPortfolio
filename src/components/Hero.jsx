@@ -18,17 +18,17 @@ const CODE_SNIPPETS = {
   'Developer.jsx': [
     { line: '01', code: 'const developer = {', color: 'text-violet-300' },
     { line: '02', code: '  name: "Nanditha M",', color: 'text-sky-300' },
-    { line: '03', code: '  role: "Full-Stack & MERN Developer",', color: 'text-slate-200' },
-    { line: '04', code: '  stack: ["React", "Tailwind", "Python", "PHP", "MySQL"],', color: 'text-indigo-300' },
-    { line: '05', code: '  focus: "Clean UX & practical problem solving",', color: 'text-slate-300' },
+    { line: '03', code: '  role: "Full-Stack Developer",', color: 'text-slate-200' },
+    { line: '04', code: '  stack: ["React", "Node.js", "Java", "Python", "MySQL"],', color: 'text-indigo-300' },
+    { line: '05', code: '  focus: "Reliable & user-friendly software",', color: 'text-slate-300' },
     { line: '06', code: '};', color: 'text-violet-300' },
   ],
-  'CRMWorkflow.php': [
-    { line: '01', code: '<?php // INDBIN CRM Onboarding Module', color: 'text-slate-500' },
-    { line: '02', code: 'function onboardAgent(array $agentData): array {', color: 'text-sky-300' },
-    { line: '03', code: '  $validated = validateWorkflow($agentData);', color: 'text-slate-200' },
-    { line: '04', code: '  $status = syncDashboardMetrics($validated);', color: 'text-violet-300' },
-    { line: '05', code: '  return ["onboarded" => true, "state" => $status];', color: 'text-indigo-300' },
+  'CRMService.js': [
+    { line: '01', code: '// INDBIN CRM RBAC & Module Config', color: 'text-slate-500' },
+    { line: '02', code: 'async function configureCRMModules(role, modules) {', color: 'text-sky-300' },
+    { line: '03', code: '  const access = await verifyRoleAccess(role);', color: 'text-slate-200' },
+    { line: '04', code: '  const sync = await mysqlPool.query(modules, access);', color: 'text-violet-300' },
+    { line: '05', code: '  return { configured: true, status: sync.state };', color: 'text-indigo-300' },
     { line: '06', code: '}', color: 'text-sky-300' },
   ],
   'AIAgent.py': [
@@ -242,7 +242,7 @@ export default function Hero() {
             className="hidden sm:flex items-center gap-2 px-3 py-2 rounded-xl border border-sky-500/35 bg-[#0b1026]/90 backdrop-blur-md shadow-xl absolute -bottom-5 -right-3 z-20"
           >
             <Database className="w-4 h-4 text-sky-400" />
-            <span className="text-xs font-mono text-slate-200">Python · PHP · MySQL</span>
+            <span className="text-xs font-mono text-slate-200">Node.js · MySQL · MongoDB</span>
           </motion.div>
 
           <TiltCard maxTilt={6}>

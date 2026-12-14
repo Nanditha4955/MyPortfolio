@@ -1,6 +1,8 @@
 # Changelog
 
 ## [2026-12-14]
+- **Files Changed**: `src/data/portfolioData.js`, `src/components/Hero.jsx`, `src/components/Resume.jsx`, `src/components/Projects.jsx`, `src/components/ProjectPreview.jsx`, `src/components/Education.jsx`, `README.md`
+- **Description**: Synced portfolio skills, experience, projects (added School Bus Tracking System), education, and README with the updated resume PDF.
 - **Files Changed**: `README.md`
 - **Description**: Updated README with the modular component structure, Framer Motion stack, current sections, and updated skills/resume details.
 
