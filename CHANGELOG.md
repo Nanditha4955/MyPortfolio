@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026-12-14]
+- **Files Changed**: `README.md`
+- **Description**: Updated README with the modular component structure, Framer Motion stack, current sections, and updated skills/resume details.
+
 ## [2026-12-09]
 - **Files Created/Updated**: `index.html`, `tailwind.config.js`, `vite.config.js`, `src/index.css`, `src/App.jsx`, `src/data/portfolioData.js`, `src/components/MotionPrimitives.jsx`, `src/components/BackgroundEffects.jsx`, `src/components/Navbar.jsx`, `src/components/Hero.jsx`, `src/components/About.jsx`, `src/components/Skills.jsx`, `src/components/Experience.jsx`, `src/components/ProjectPreview.jsx`, `src/components/Projects.jsx`, `src/components/Education.jsx`, `src/components/Certifications.jsx`, `src/components/Contact.jsx`, `src/components/Footer.jsx`
 - **Description**: Redesigned portfolio into modular React components with deep navy/purple/blue theme, Framer Motion animations, interactive previews, and Vercel-ready Vite routing.

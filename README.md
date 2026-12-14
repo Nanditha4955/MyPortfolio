@@ -4,8 +4,9 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-0055FF?style=flat&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
-A sleek, responsive, and performance-focused personal portfolio website built with **React**, **Vite**, and **Tailwind CSS**.
+A modern, responsive developer portfolio built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
 
 ---
 
@@ -18,28 +19,29 @@ A sleek, responsive, and performance-focused personal portfolio website built wi
 
 ## ✨ Features
 
-- **Modern Minimalist Aesthetic:** Deep obsidian/true-black background palette with crisp emerald and zinc accents.
-- **Responsive Across Devices:** Mobile-first layout with smooth navigation drawer and flexible desktop views.
-- **Curated Sections:**
-  - **Hero:** Catchy introduction, key metrics (Shipped Projects, B.Tech CGPA, Class of 2026), and direct action links.
-  - **About Me:** Academic background from Mangalam College of Engineering (B.Tech in CS with Minor in Robotics).
-  - **Experience & Internships:** Hands-on industry background at INDBIN CRM Fintech Services, Teklearn (UI/UX with AI), and NEST Cyber Campus (Python).
-  - **Technical Skills:** Categorized competencies across Frontend, Backend & APIs, Databases, Programming Languages, and Dev Tools.
-  - **Projects Showcase:** Filterable tabs dividing **Personal Projects** (with GitHub repo & live demo) and **Academic Projects**.
-  - **Certifications:** Verified credentials from Infosys Springboard (MERN), AWS (Cloud Practitioner & Prompt Engineering), and NPTEL.
-  - **Download Resume:** Direct offline PDF download trigger (`Nanditha_M_Resume.pdf`) and in-browser preview option.
-  - **Direct Contact:** Client-side email composition form using secure native `mailto:`, avoiding paid third-party dependencies.
+- **Deep Navy, Violet & Blue Design:** Glassmorphic cards, ambient cosmic gradients, custom motion primitives, and 3D tilt interactions with `prefers-reduced-motion` support.
+- **Responsive Navigation:** Sticky navbar with mobile drawer and smooth section scrolling.
+- **Portfolio Sections:**
+  - **Hero:** Dynamic typewriter roles (`Full-Stack Developer`, `MERN Stack Developer`, `React Developer`, `Software Developer`), interactive multi-tab code preview (`Developer.jsx`, `CRMWorkflow.php`, `AIAgent.py`), and quick navigation.
+  - **About:** Engineering background covering full-stack development (React, Python, PHP, SQL) and enterprise CRM workflows.
+  - **Skills:** Categorized into **Frontend**, **Backend** (`Python`, `PHP`, `C`), **Database** (`MySQL`, `SQL`), and **Tools** (`Git`, `GitHub`, `VS Code`, `Figma`, `Vercel`).
+  - **Experience:** Internships at **INDBIN Fintech Services LLP**, **Teklearn**, and **NEST Cyber Campus**.
+  - **Projects:** Interactive showcase with live UI mock previews for **Expense Tracker**, **INDBIN CRM**, and **Mock Interview Training Platform Using AI Agents**.
+  - **Education:** B.Tech in Computer Science and Engineering at Mangalam College of Engineering.
+  - **Certifications:** Credentials from Infosys Springboard (MERN Stack & FSD), AWS (Cloud Practitioner Essentials & Foundations of Prompt Engineering), and NPTEL • IIT Madras (Python for Data Science), with a **Show Credential** modal viewer.
+  - **Resume:** Direct PDF download (`Nanditha_M_Resume.pdf`), fullscreen preview modal, and open-in-new-tab option.
+  - **Contact:** Direct contact links and client-side `mailto:` inquiry form.
 
 ---
 
 ## 🛠️ Tech Stack
 
 - **Framework:** [React 18](https://react.dev/)
-- **Bundler & Build Tool:** [Vite](https://vitejs.dev/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Bundler & Build Tool:** [Vite 5.4](https://vitejs.dev/)
+- **Styling:** [Tailwind CSS 3.4](https://tailwindcss.com/), PostCSS, Autoprefixer
+- **Animations:** [Framer Motion 11](https://www.framer.com/motion/)
 - **Icons:** [Lucide React](https://lucide.dev/)
-- **Design System:** Responsive CSS3, PostCSS, Autoprefixer
-- **Deployment & CI/CD:** GitHub Actions & GitHub Pages
+- **Deployment & CI/CD:** GitHub Actions & GitHub Pages (with Vercel-compatible base path config)
 
 ---
 
@@ -49,21 +51,39 @@ A sleek, responsive, and performance-focused personal portfolio website built wi
 MyPortfolio/
 ├── .github/
 │   └── workflows/
-│       └── static.yml         # GitHub Actions automated Pages deployment
+│       └── static.yml              # GitHub Actions automated Pages deployment
 ├── public/
-│   ├── Nanditha_M_Resume.pdf  # Downloadable PDF resume
-│   └── profile.jpg            # Profile asset
+│   ├── certificates/               # Certificate images for the credential modal
+│   ├── Nanditha_M_Resume.pdf       # Downloadable PDF resume
+│   └── profile.jpg                 # Profile image
 ├── src/
-│   ├── App.jsx                # Core portfolio application component
-│   ├── index.css              # Global styles & Tailwind directives
-│   └── main.jsx               # React DOM entry point
-├── index.html                 # HTML template
-├── package.json               # Dependencies and scripts
-├── postcss.config.js          # PostCSS configuration
-├── tailwind.config.js         # Tailwind theme & color setup
-├── vite.config.js             # Vite configuration for GitHub Pages
-├── CHANGELOG.md               # Project change history
-└── README.md                  # Project documentation
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── BackgroundEffects.jsx
+│   │   ├── Certifications.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Education.jsx
+│   │   ├── Experience.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   ├── MotionPrimitives.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ProjectPreview.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Resume.jsx
+│   │   └── Skills.jsx
+│   ├── data/
+│   │   └── portfolioData.js        # Centralized portfolio content & links
+│   ├── App.jsx                     # Root layout and section composition
+│   ├── index.css                   # Global styles & Tailwind directives
+│   └── main.jsx                    # React DOM entry point
+├── index.html                      # HTML template
+├── package.json                    # Dependencies and scripts
+├── postcss.config.js               # PostCSS configuration
+├── tailwind.config.js              # Tailwind theme & color setup
+├── vite.config.js                  # Vite configuration (GitHub Pages & Vercel)
+├── CHANGELOG.md                    # Project change history
+└── README.md                       # Project documentation
 ```
 
 ---
@@ -120,9 +140,3 @@ The project deploys automatically to **GitHub Pages** using GitHub Actions:
 - **Email:** [mnanditha186@gmail.com](mailto:mnanditha186@gmail.com)
 - **LinkedIn:** [linkedin.com/in/Nanditha2004](https://linkedin.com/in/Nanditha2004)
 - **GitHub:** [github.com/Nanditha4955](https://github.com/Nanditha4955)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
