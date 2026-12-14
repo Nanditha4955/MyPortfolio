@@ -13,6 +13,10 @@
 - **Description**: Removed inline certificate thumbnails from certification cards so certificates are only shown inside the modal when clicking Show Credential.
 - **Files Created/Updated**: `public/Nanditha_M_Resume.pdf`, `src/data/portfolioData.js`, `src/components/Resume.jsx`, `src/App.jsx`
 - **Description**: Added Resume section with embedded PDF viewer, fullscreen preview modal, and direct download linked to the uploaded resume PDF.
+- **Files Changed**: `src/components/Resume.jsx`
+- **Description**: Simplified Resume section heading to "Resume" and removed inline PDF embed so browser PDF focus no longer auto-scrolls the page on load (preview stays in modal).
+- **Files Changed**: `public/Nanditha_M_Resume.pdf`, `src/data/portfolioData.js`, `src/components/Resume.jsx`
+- **Description**: Replaced resume PDF with updated version and removed all .NET references from skills, about, and resume summary.
 
 ## [2026-11-23]
 - **Files Created/Updated**: `package.json`, `vite.config.js`, `tailwind.config.js`, `postcss.config.js`, `index.html`, `src/main.jsx`, `src/App.jsx`, `src/index.css`

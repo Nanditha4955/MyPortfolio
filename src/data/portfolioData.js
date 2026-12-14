@@ -30,7 +30,7 @@ export const ABOUT_HIGHLIGHTS = [
     title: 'Frontend & Backend Craft',
     subtitle: 'End-to-End Web Applications',
     description:
-      'Passionate about building responsive React interfaces paired with structured server-side logic in Python, PHP, .NET, and SQL.',
+      'Passionate about building responsive React interfaces paired with structured server-side logic in Python, PHP, and SQL.',
   },
   {
     phase: '03',
@@ -63,7 +63,7 @@ export const SKILL_CATEGORIES = [
     accent: 'from-blue-500/20 to-indigo-500/20',
     border: 'hover:border-blue-500/40',
     iconColor: 'text-sky-400',
-    skills: ['Python', 'PHP', 'C', '.NET'],
+    skills: ['Python', 'PHP', 'C'],
   },
   {
     id: 'database',

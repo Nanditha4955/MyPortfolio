@@ -33,7 +33,7 @@ export default function Resume() {
     <section id="resume" className="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <SectionHeader
         eyebrow="Curriculum Vitae"
-        title="Resume & Download"
+        title="Resume"
         subtitle="Preview or download my latest resume covering full-stack development, internships, academic projects, and certifications."
       />
 
@@ -59,7 +59,7 @@ export default function Resume() {
               </h3>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Includes hands-on experience in React, Node.js, .NET, Python, PHP, and MySQL,
+                Includes hands-on experience in React, Node.js, Python, PHP, and MySQL,
                 along with enterprise CRM internship contributions and AWS/NPTEL/Infosys
                 credentials.
               </p>
@@ -109,57 +109,6 @@ export default function Resume() {
             </div>
           </div>
         </TiltCard>
-      </motion.div>
-
-      {/* Embedded Live Resume Document Viewer */}
-      <motion.div
-        initial={{ opacity: 0, y: 24 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={viewportConfig}
-        transition={{ duration: 0.5, delay: 0.1 }}
-        className="mt-8 rounded-3xl border border-slate-800/85 bg-[#070b1c]/90 backdrop-blur-xl overflow-hidden shadow-2xl"
-      >
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-6 py-4 bg-[#050816] border-b border-slate-800/80">
-          <div className="flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-violet-400 shadow-[0_0_10px_rgba(167,139,250,0.8)]" />
-            <span className="text-sm font-semibold text-white font-mono">
-              Nanditha_M_Resume.pdf
-            </span>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setModalOpen(true)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 text-xs font-mono border border-slate-800 transition cursor-pointer"
-            >
-              <Eye className="w-3.5 h-3.5 text-sky-400" />
-              <span>Fullscreen</span>
-            </button>
-            <a
-              href={resumeUrl}
-              download="Nanditha_M_Resume.pdf"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-violet-600 to-blue-600 hover:from-violet-500 hover:to-blue-500 text-white text-xs font-semibold transition"
-            >
-              <Download className="w-3.5 h-3.5" />
-              <span>Download</span>
-            </a>
-          </div>
-        </div>
-
-        <div className="w-full h-[620px] bg-[#040712]">
-          <object
-            data={`${resumeUrl}#toolbar=1&navpanes=0`}
-            type="application/pdf"
-            className="w-full h-full border-none"
-          >
-            <iframe
-              src={resumeUrl}
-              className="w-full h-full border-none"
-              title="Nanditha M Resume Preview"
-            />
-          </object>
-        </div>
       </motion.div>
 
       {/* Fullscreen Resume Modal */}
